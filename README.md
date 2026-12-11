@@ -1,5 +1,7 @@
 # StarPivot · 星枢
 
+> **English:** A HarmonyOS take on Shizuku: expose HDC's shell as a local HTTP API.
+
 > 把 HarmonyOS 的 **HDC / hdc shell（设备端 uid=2000 shell）** 能力封装成一套本地 HTTP 接口，
 > 供设备上的其它应用调用；自带界面，1.2.2 起本体只保留终端，其余工具能力由随版本发布的
 > **XS工具箱（`com.StPvt.tools.xs`）** 演示并调用。
